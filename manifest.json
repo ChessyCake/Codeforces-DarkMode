@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Codeforces-Dark Mode",
+    "version": "1.0",
+    "description": "Custom dark theme for Codeforces",
+    "content_scripts":[
+        {
+            "matches" : ["https://codeforces.com/*"],
+            "js" : ["cf-dm.js"],
+            "run_at": "document_idle"
+        }
+    ]
+}
